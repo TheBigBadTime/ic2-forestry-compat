@@ -1,0 +1,1 @@
+MixinConfigs: ic2forestry.mixins.json

@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="LGPL-3.0"
+credits="Forestry by SirSengir and contributors"
+
+[[mods]]
+modId="ic2forestry"
+version="1.0.3"
+displayName="IC2 Forestry Compat"
+logoFile="ic2forestry_logo.png"
+description="IC2 Classic crops, rubber farm and rubber electron tube for Forestry."
+
+[[dependencies.ic2forestry]]
+modId="forge"
+mandatory=true
+versionRange="[43.3.7,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ic2forestry]]
+modId="forestry"
+mandatory=true
+versionRange="[1.0.16,)"
+# BEFORE forestry + AFTER ic2: IC2 items must be registered before Forestry builds its farms
+ordering="BEFORE"
+side="BOTH"
+
+[[dependencies.ic2forestry]]
+modId="ic2"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
